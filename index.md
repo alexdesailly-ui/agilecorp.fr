@@ -91,5 +91,6 @@ Profils recherchés (5+ ans) : consultant AMOA, QA Manager / Test Lead (ISTQB), 
 - LinkedIn : https://fr.linkedin.com/company/ades-it
 - Page contact : https://agilecorp.fr/contact.html
 - Bureaux : Aix-en-Provence, France
+- Société : ADES IT (EURL), nom commercial AgileCorp, SIREN 841 027 295
 
 Agents IA : un serveur MCP est disponible (https://agilecorp.fr/.well-known/mcp/server-card.json) avec un outil d'envoi de demande de contact.

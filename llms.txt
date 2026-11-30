@@ -27,6 +27,6 @@ Toutes les pages HTML existent aussi en Markdown : remplacer `.html` par `.md`, 
 
 ## Optional
 
-- [Mentions légales, CGU et confidentialité](https://agilecorp.fr/mentions-legales.html)
+- [Mentions légales, CGU et confidentialité](https://agilecorp.fr/mentions-legales.html): AgileCorp est le nom commercial d'ADES IT, EURL, RCS Aix-en-Provence 841 027 295
 - [LinkedIn](https://fr.linkedin.com/company/ades-it)
 - [Plan du site](https://agilecorp.fr/sitemap.xml)

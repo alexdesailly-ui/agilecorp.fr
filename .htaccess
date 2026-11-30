@@ -31,11 +31,11 @@ RewriteRule ^tools/ - [F,L]
 
   # RFC 8288 : annonce des ressources pour agents sur toutes les pages HTML
   <FilesMatch "\.html$">
-    Header append Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\""
-    Header append Link "</.well-known/mcp/server-card.json>; rel=\"service-desc\"; type=\"application/json\""
+    Header append Link '</llms.txt>; rel="describedby"; type="text/plain"'
+    Header append Link '</.well-known/mcp/server-card.json>; rel="service-desc"; type="application/json"'
   </FilesMatch>
   <Files "index.html">
-    Header append Link "</index.md>; rel=\"alternate\"; type=\"text/markdown\""
+    Header append Link '</index.md>; rel="alternate"; type="text/markdown"'
   </Files>
 
   <Files "server-card.json">

@@ -1425,3 +1425,15 @@ h4 { font-size: 1.125rem; }
   .sectors-grid { grid-template-columns: 1fr; }
   .careers-values { grid-template-columns: 1fr; }
 }
+
+/* Liens légaux du pied de page */
+.footer-bottom p a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.footer-bottom p a:hover { color: var(--color-accent); }
+
+/* Pages simples (contact, mentions légales) */
+.page-simple .article-section h2 { margin-top: 8px; }
+.page-simple .todo { background: #fff3cd; color: #7a5a00; padding: 0 4px; border-radius: 3px; font-weight: 600; }
+.page-simple dl { display: grid; grid-template-columns: max-content 1fr; gap: 8px 24px; margin: 16px 0 24px; }
+.page-simple dt { font-weight: 700; }
+.page-simple dd { margin: 0; }
+@media (max-width: 600px) { .page-simple dl { grid-template-columns: 1fr; gap: 2px; } .page-simple dd { margin-bottom: 10px; } }

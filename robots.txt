@@ -1,4 +1,14 @@
+# AgileCorp — politique d'exploration
+# Content Signals (https://contentsignals.org) :
+#   search   = indexation et liens dans les moteurs de recherche
+#   ai-input = utilisation en temps réel par les assistants IA pour répondre (avec citation)
+#   ai-train = entraînement ou ajustement de modèles d'IA
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
+
+# Ressources pour agents IA
+# llms.txt : https://agilecorp.fr/llms.txt
+# MCP      : https://agilecorp.fr/.well-known/mcp/server-card.json
 
 Sitemap: https://agilecorp.fr/sitemap.xml

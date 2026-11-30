@@ -1,0 +1,47 @@
+# AgileCorp — configuration Hostinger (LiteSpeed/Apache)
+Options -Indexes
+DirectoryIndex index.html index.php
+
+AddType text/markdown;charset=utf-8 .md
+AddType text/plain;charset=utf-8 .txt
+AddType application/json;charset=utf-8 .json
+
+RewriteEngine On
+
+# --- Endpoint MCP (Streamable HTTP) : https://agilecorp.fr/mcp ---
+RewriteRule ^mcp/?$ mcp.php [L,QSA]
+
+# --- Négociation de contenu : Markdown pour les agents (Accept: text/markdown) ---
+RewriteCond %{HTTP:Accept} text/markdown [NC]
+RewriteRule ^(index\.html)?$ index.md [L,T=text/markdown;charset=utf-8,E=MDNEG:1]
+
+RewriteCond %{HTTP:Accept} text/markdown [NC]
+RewriteCond %{REQUEST_FILENAME} ^(.+)\.html$
+RewriteCond %1.md -f
+RewriteRule ^(.+)\.html$ $1.md [L,T=text/markdown;charset=utf-8,E=MDNEG:1]
+
+# Fichiers internes non publics
+RewriteRule ^tools/ - [F,L]
+
+<IfModule mod_headers.c>
+  # La réponse varie selon Accept (HTML ou Markdown) : indispensable pour les caches/CDN
+  <FilesMatch "\.(html|md)$">
+    Header merge Vary "Accept"
+  </FilesMatch>
+
+  # RFC 8288 : annonce des ressources pour agents sur toutes les pages HTML
+  <FilesMatch "\.html$">
+    Header append Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+    Header append Link "</.well-known/mcp/server-card.json>; rel=\"service-desc\"; type=\"application/json\""
+  </FilesMatch>
+  <Files "index.html">
+    Header append Link "</index.md>; rel=\"alternate\"; type=\"text/markdown\""
+  </Files>
+
+  <Files "server-card.json">
+    Header set Access-Control-Allow-Origin "*"
+  </Files>
+  <FilesMatch "^(llms\.txt|.*\.md)$">
+    Header set Access-Control-Allow-Origin "*"
+  </FilesMatch>
+</IfModule>

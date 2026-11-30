@@ -1,0 +1,36 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/mcp-server-card/v1.json",
+  "version": "1.0",
+  "protocolVersion": "2025-11-25",
+  "name": "agilecorp",
+  "serverInfo": {
+    "name": "agilecorp",
+    "title": "AgileCorp — Conseil IT",
+    "version": "1.0.0"
+  },
+  "description": "Serveur MCP public d'AgileCorp, cabinet de conseil IT (AMOA, QA, pilotage de projets, agilité, conduite du changement) basé à Aix-en-Provence. Présentation du cabinet, retours de mission anonymisés et demande de contact.",
+  "websiteUrl": "https://agilecorp.fr/",
+  "documentationUrl": "https://agilecorp.fr/llms.txt",
+  "iconUrl": "https://agilecorp.fr/logo-agile-corp.png",
+  "endpoint": "https://agilecorp.fr/mcp",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://agilecorp.fr/mcp"
+  },
+  "remotes": [
+    { "type": "streamable-http", "url": "https://agilecorp.fr/mcp" }
+  ],
+  "capabilities": {
+    "tools": { "listChanged": false }
+  },
+  "authentication": {
+    "required": false,
+    "schemes": []
+  },
+  "tools": [
+    { "name": "get_company_overview", "description": "Présentation complète d'AgileCorp en Markdown." },
+    { "name": "list_case_studies", "description": "Liste des retours de mission (expertise, secteur, durée, résultats), filtrable par mot-clé." },
+    { "name": "get_case_study", "description": "Texte complet d'un retour de mission en Markdown." },
+    { "name": "request_contact", "description": "Envoie une demande de contact à AgileCorp (réponse sous 24 h)." }
+  ]
+}

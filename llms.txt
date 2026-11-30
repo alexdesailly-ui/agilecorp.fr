@@ -1,0 +1,32 @@
+# AgileCorp
+
+> Cabinet de conseil IT basé à Aix-en-Provence (France). Experts confirmés (10+ ans, certifiés ISTQB et PSM) en AMOA, QA et stratégie de tests, pilotage de projets IT, agilité/Scrum et conduite du changement. Intervient sur des projets critiques pour les DSI, directeurs de programme et ESN, partout en France. Réponse sous 24 h par un expert senior.
+
+Positionnement : ni ESN (pas de profils juniors ni génériques), ni grand cabinet (accès direct aux seniors, décisions en 24 h), ni freelance (structure pérenne, capacité de remplacement). Modes d'intervention : régie, forfait, mode commando, marque blanche pour les ESN partenaires. Intervention possible en 48 h sur un projet en difficulté.
+
+Secteurs : banque & finance, assurance, secteur public, industrie & énergie, télécoms, retail, santé, transport.
+
+Toutes les pages HTML existent aussi en Markdown : remplacer `.html` par `.md`, ou envoyer l'en-tête `Accept: text/markdown`.
+
+## Pages principales
+
+- [Accueil (Markdown)](https://agilecorp.fr/index.md): expertises, méthode, différenciation, secteurs, résultats chiffrés, partenariats ESN, carrières
+- [Contact](https://agilecorp.fr/contact.html): email, téléphone, WhatsApp, formulaire ; réponse sous 24 h
+
+## Retours de terrain (cas clients anonymisés)
+
+- [Recette d'une refonte SI bancaire](https://agilecorp.fr/articles/recette-refonte-si-bancaire.md): AMOA/QA, banque, 4 mois — -60 % d'anomalies en production, 380/380 cas de tests exécutés, Go-Live à la date
+- [Déployer un outil auprès de 3 000 utilisateurs](https://agilecorp.fr/articles/deploiement-3000-utilisateurs.md): conduite du changement, assurance, 6 mois — 92 % d'adoption, -40 % de tickets support
+- [Sauver un projet en cycle en V avec Scrum](https://agilecorp.fr/articles/sauver-projet-agile.md): agilité, services financiers, 8 mois — cycle de livraison divisé par deux, +35 % de satisfaction métier
+- [Migration applicative critique, 15 parties prenantes](https://agilecorp.fr/articles/migration-applicative-critique.md): pilotage projet, banque, 5 mois — livré à la date, 0 incident post-MEP
+
+## Pour les agents
+
+- [Serveur MCP](https://agilecorp.fr/.well-known/mcp/server-card.json): endpoint Streamable HTTP https://agilecorp.fr/mcp, sans authentification. Outils : présentation du cabinet, liste et lecture des retours de terrain, envoi d'une demande de contact.
+- Sur la page d'accueil, des outils WebMCP (`navigator.modelContext`) sont enregistrés pour les agents intégrés au navigateur.
+
+## Optional
+
+- [Mentions légales, CGU et confidentialité](https://agilecorp.fr/mentions-legales.html)
+- [LinkedIn](https://fr.linkedin.com/company/ades-it)
+- [Plan du site](https://agilecorp.fr/sitemap.xml)
